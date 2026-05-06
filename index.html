@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Estudante</title>
+</head>
+
+<body>
+    <!-- Feito por Renan de Oliveira Jussiani -->
+    <!-- Turma: ADS - 3 fase -->          
+
+    <!-- SESSÃO DO FORMULÁRIO -->
+    <div class="form-container">
+        <h1>Cadastro de Estudante</h1>
+
+        <form id="formEstudante">
+            <!-- Arquivo escondido para guardar o ID quando estiver editando -->
+            <input type="hidden" id="estudanteId">
+
+            <div class="row">
+                <div class="form-group col-foto">
+                    <label for="foto">Foto</label>
+                    <div class="foto-container">
+                        <input type="file" id="foto" accept="image/*">
+                        <img id="fotoPreview" class="foto-preview" alt="Pré-visualização da foto">
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="form-group col-nome">
+                    <label for="nome">Nome</label>
+                    <input type="text" id="nome" required>
+                </div>
+                <div class="form-group col-matricula">
+                    <label for="matricula">Matrícula</label>
+                    <input type="number" id="matricula" required>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="form-group col-data">
+                    <label for="dataNasc">Data Nascimento</label>
+                    <input type="date" id="dataNasc" required>
+                </div>
+                <div class="form-group col-civil">
+                    <label for="estadoCivil">Estado Civil</label>
+                    <select id="estadoCivil" required>
+                        <option value="">Escolha</option>
+                        <option value="Solteiro(a)">Solteiro(a)</option>
+                        <option value="Casado(a)">Casado(a)</option>
+                        <option value="Divorciado(a)">Divorciado(a)</option>
+                        <option value="Viúvo(a)">Viúvo(a)</option>
+                    </select>
+                </div>
+                <div class="form-group col-profissao">
+                    <label for="profissao">Profissão</label>
+                    <input type="text" id="profissao" required>
+                </div>
+            </div>
+
+            <button type="submit" class="btn-salvar" id="btnSalvar">Salvar</button>
+        </form>
+    </div>
+
+    <!-- SESSÃO DE LISTAGEM DAS CARTEIRINHAS -->
+    <div class="cards-container" id="listaCarteirinhas">
+        <!-- As carteirinhas geradas pelo JavaScript aparecerão aqui -->
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
